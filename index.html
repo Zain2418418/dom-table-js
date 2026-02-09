@@ -1,0 +1,165 @@
+<!Doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Student Data Table</title>
+  </head>
+  <body>
+    <h1>Table for Student Data</h1>
+
+    <!-- Add New Student Button -->
+    <div class="add-student-container">
+      <button class="add-student-btn" id="addStudentBtn">
+        Add New Student
+      </button>
+    </div>
+
+    <!-- Student Table -->
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Roll No</th>
+          <th>Course</th>
+          <th>Grade</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="tbody">
+        <tr>
+          <td>Rehan</td>
+          <td>203165</td>
+          <td>BIO Medical</td>
+          <td>A</td>
+          <td>
+            <button class="edit-btn">Edit</button>
+            <button class="delete-btn">Delete</button>
+          </td>
+        </tr>
+        <tr>
+          <td>Ahmed</td>
+          <td>203166</td>
+          <td>CS</td>
+          <td>A</td>
+          <td>
+            <button class="edit-btn">Edit</button>
+            <button class="delete-btn">Delete</button>
+          </td>
+        </tr>
+        <tr>
+          <td>Imran</td>
+          <td>203167</td>
+          <td>English</td>
+          <td>A</td>
+          <td>
+            <button class="edit-btn">Edit</button>
+            <button class="delete-btn">Delete</button>
+          </td>
+        </tr>
+        <tr>
+          <td>Zain</td>
+          <td>203168</td>
+          <td>Computer Science</td>
+          <td>A</td>
+          <td>
+            <button class="edit-btn">Edit</button>
+            <button class="delete-btn">Delete</button>
+          </td>
+        </tr>
+        <tr>
+          <td>Sharjeel</td>
+          <td>203169</td>
+          <td>Enginer</td>
+          <td>A</td>
+          <td>
+            <button class="edit-btn">Edit</button>
+            <button class="delete-btn">Delete</button>
+          </td>
+        </tr>
+        <tr>
+          <td>Bilal</td>
+          <td>203170</td>
+          <td>BIO Medical</td>
+          <td>A</td>
+          <td>
+            <button class="edit-btn">Edit</button>
+            <button class="delete-btn">Delete</button>
+          </td>
+        </tr>
+        <tr>
+          <td>Mubeen</td>
+          <td>203171</td>
+          <td>BIO Medical</td>
+          <td>A</td>
+          <td>
+            <button class="edit-btn">Edit</button>
+            <button class="delete-btn">Delete</button>
+          </td>
+        </tr>
+        <tr>
+          <td>Usama</td>
+          <td>203172</td>
+          <td>BIO Medical</td>
+          <td>A</td>
+          <td>
+            <button class="edit-btn">Edit</button>
+            <button class="delete-btn">Delete</button>
+          </td>
+        </tr>
+        <tr>
+          <td>Sohail</td>
+          <td>203173</td>
+          <td>BIO Medical</td>
+          <td>A</td>
+          <td>
+            <button class="edit-btn">Edit</button>
+            <button class="delete-btn">Delete</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- Modal for Add/Edit Student -->
+    <div id="studentModal" class="modal">
+      <div class="modal-content">
+        <button class="close-btn" id="closeModal">&times;</button>
+        <form id="studentForm">
+          <h2 id="formTitle">Add New Student</h2>
+
+          <div class="form-group">
+            <label for="studentName">Name:</label>
+            <input type="text" id="studentName" required />
+          </div>
+
+          <div class="form-group">
+            <label for="studentRoll">Roll No:</label>
+            <input type="number" id="studentRoll" required />
+          </div>
+
+          <div class="form-group">
+            <label for="studentCourse">Course:</label>
+            <input type="text" id="studentCourse" required />
+          </div>
+
+          <div class="form-group">
+            <label for="studentGrade">Grade:</label>
+            <select id="studentGrade" required>
+              <option value="">Select Grade</option>
+              <option value="A">A</option>
+              <option value="B">B</option>
+              <option value="C">C</option>
+              <option value="D">D</option>
+              <option value="F">F</option>
+            </select>
+          </div>
+
+          <button type="submit">Save Student</button>
+        </form>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
